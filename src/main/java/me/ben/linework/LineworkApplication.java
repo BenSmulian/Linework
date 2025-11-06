@@ -193,7 +193,7 @@ public class LineworkApplication extends Application {
             Point2D groupScene = dotGroup.localToScene(0, 0); // top-left of the group
             lastMouse.set(mouseScene.subtract(groupScene));
 
-            if ((clickedNode == scene.getRoot() && clickedNode instanceof AnchorPane && !event.isControlDown())
+            if ((clickedNode == scene.getRoot() && clickedNode instanceof AnchorPane && !event.isControlDown() && !event.isShiftDown())
                     || (clickedNode instanceof Polygon && !event.isControlDown())) {
                 Dot newDot = CreateDot(event.getX(), event.getY());
 
